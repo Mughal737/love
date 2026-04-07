@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Princess Mahnoor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            background-color: #050505;
+            color: #d4af37; /* Gold */
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle, #1a0a0a 0%, #050505 100%);
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 6rem;
+            margin: 0;
+            color: #d4af37;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+        }
+
+        .sub-text {
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            color: #ffffff;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: -50px auto 50px auto;
+            padding: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .tareef-text {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #f0f0f0;
+            font-style: italic;
+        }
+
+        .nikkah-section {
+            background: #d4af37;
+            color: #000;
+            padding: 30px;
+            border-radius: 15px;
+            font-weight: 600;
+        }
+
+        .nikkah-title {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            text-decoration: underline;
+        }
+
+        .nikkah-note {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .footer {
+            text-align: center;
+            padding-bottom: 50px;
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+        }
+
+        .miss-you {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            color: #ff4d4d;
+            margin-top: 10px;
+            letter-spacing: 2px;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: fixed;
+            color: #ff4d4d;
+            font-size: 20px;
+            user-select: none;
+            pointer-events: none;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Mahnoor</h1>
+        <div class="sub-text">MY PRINCESS, MY WORLD</div>
+    </div>
+
+    <div class="container">
+        <!-- Tareef Section -->
+        <div class="card">
+            <p class="tareef-text">
+                "Mahnoor, tum mere liye Allah ka wo tohfa ho jiski koi qeemat nahi. 
+                Tumhari muskurahat mere din ki sabse badi khushi hai. 
+                Main waada karta hoon ke tumhe hamesha rani bana kar rakhunga, 
+                tumhare har dukh ko apna samjhunga aur tumse hamesha be-inteha mohabbat karunga. 
+                Tum mere liye sabse khaas ho aur hamesha rahogi."
+            </p>
+        </div>
+
+        <!-- Simple Nikkah Note -->
+        <div class="nikkah-section">
+            <div class="nikkah-title">Hamara Nikkah 💍</div>
+            <p class="nikkah-note">
+                "Mahnoor, mera tumse waada hai ke main hamesha tumhara sath nibhaunga. 
+                Main chahta hoon ke hamara jald Nikkah ho aur hum hamesha ke liye ek dusre ke ho jayen. 
+                Main tumhein apni izzat aur apni jaan maan kar sari zindagi tumhare sath guzarna chahta hoon. 
+                Bas hamesha mere sath rehna."
+            </p>
+        </div>
+
+        <div class="footer">
+            Muni Loves You ❤️
+            <div class="miss-you">BHT MISS KARTA HOON APKO JAAN!</div>
+        </div>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.classList.add('heart');
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            
+            const animation = heart.animate([
+                { transform: 'translateY(100vh) scale(0)', opacity: 1 },
+                { transform: 'translateY(-10vh) scale(1.5)', opacity: 0 }
+            ], {
+                duration: 4000,
+                easing: 'linear'
+            });
+
+            document.body.appendChild(heart);
+            animation.onfinish = () => heart.remove();
+        }
+        setInterval(createHeart, 300);
+    </script>
+
+</body>
+</html>
